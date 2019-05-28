@@ -4,7 +4,7 @@ Brainstorm:
 * soccer game prediction
 * dog identifier
 * Black Friday 
-* [German Traffic Sign Recognition Benchmark](https://www.kaggle.com/iarunava/happy-house-dataset)
+* [German Traffic Sign Recognition Benchmark](https://www.kaggle.com/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign)
 * [Happy House Dataset](https://www.kaggle.com/iarunava/happy-house-dataset) - capture an image when someone is smiling
 * Olympia Dataset 
 * Premier League
